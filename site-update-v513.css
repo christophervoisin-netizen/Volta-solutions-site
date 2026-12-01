@@ -4,31 +4,55 @@
 .top-trust-strip .v513-trust-mini-link:hover,.top-trust-strip .v513-trust-mini-link:focus-visible{border-bottom-style:solid}
 .hero-stats .v513-hero-reviews strong{font-size:clamp(.97rem,1.35vw,1.28rem);white-space:normal;line-height:1.2}
 .hero-stats .v513-hero-reviews small{font-size:clamp(.7rem,1vw,.82rem)}
-#avis.reviews-wow{overflow:hidden}
-#avis .v513-reputation-layout{box-sizing:border-box;display:grid;grid-template-columns:minmax(0,1.18fr) minmax(0,.82fr);gap:clamp(20px,3vw,42px);align-items:stretch;max-width:1220px;margin:0 auto;text-align:left}
-#avis .v513-reputation-copy{min-width:0;padding:clamp(12px,2.2vw,28px) 0}
-#avis .v513-reputation-copy .section-kicker{margin:0 0 15px}
-#avis .v513-reputation-copy h2{font-size:clamp(1.95rem,3.8vw,3.2rem);line-height:1.12;letter-spacing:-.03em;max-width:16ch;margin:0 0 20px;overflow-wrap:normal}
-#avis .v513-reputation-intro{font-size:clamp(1.06rem,1.5vw,1.23rem);font-weight:650;line-height:1.55;color:#152235;max-width:62ch;margin:0 0 14px}
-#avis .v513-reputation-text{font-size:1rem;line-height:1.76;color:#4b5565;max-width:68ch;margin:0 0 27px}
-#avis .v513-reputation-actions{display:flex;flex-direction:column;align-items:flex-start;gap:12px;margin:0 0 15px}
-#avis .v513-google-primary,#avis .v513-google-secondary{box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;gap:11px;max-width:100%;min-height:54px;padding:14px 22px;text-decoration:none;border-radius:13px;font-weight:800;line-height:1.35;text-align:center;transition:background .16s ease,box-shadow .16s ease,transform .16s ease}
-#avis .v513-google-primary{background:#f6ce4b;color:#111827;border:2px solid #e8bc31;box-shadow:0 12px 25px rgba(151,115,13,.19)}
-#avis .v513-google-primary:hover{background:#ffe27b;box-shadow:0 15px 28px rgba(151,115,13,.24);transform:translateY(-2px)}
-#avis .v513-google-secondary{color:#26354b;background:#fff;border:1px solid #cbd5e1;min-height:46px;padding:11px 16px;font-weight:740}
-#avis .v513-google-secondary:hover{background:#f1f5f9;border-color:#94a3b8}
-#avis .v513-google-primary:focus-visible,#avis .v513-google-secondary:focus-visible{outline:3px solid #1d4ed8;outline-offset:3px}
-#avis .v513-link-arrow{font-size:1.15rem;font-weight:800;flex:0 0 auto}
-#avis .v513-reputation-fineprint{font-size:.84rem;line-height:1.55;color:#64748b;margin:10px 0 0;max-width:64ch}
-#avis .v513-reputation-proof{box-sizing:border-box;min-width:0;position:relative;overflow:hidden;padding:clamp(25px,3.1vw,43px);border:1px solid rgba(246,206,75,.38);border-radius:24px;color:#f8fafc;background:linear-gradient(141deg,#111827 0%,#1d2b42 62%,#263d55 100%);box-shadow:0 18px 42px rgba(15,23,42,.16);display:flex;flex-direction:column;justify-content:center}
-#avis .v513-reputation-proof:before{content:"";position:absolute;right:-110px;top:-95px;width:280px;height:280px;background:radial-gradient(circle,rgba(246,206,75,.16),transparent 66%);pointer-events:none}
-#avis .v513-reputation-symbol{display:grid;place-items:center;width:60px;height:60px;background:rgba(246,206,75,.13);color:#f6ce4b;border:1px solid rgba(246,206,75,.36);border-radius:18px;font-size:2.5rem;line-height:1;margin-bottom:25px}
-#avis .v513-reputation-overline{font-size:.77rem;letter-spacing:.13em;text-transform:uppercase;font-weight:850;color:#f6ce4b;margin:0 0 12px}
-#avis .v513-reputation-proof h3{font-size:clamp(1.52rem,2.5vw,2.1rem);line-height:1.17;color:#fff;letter-spacing:-.025em;margin:0 0 22px;max-width:20ch}
-#avis .v513-reputation-list{display:grid;gap:16px;list-style:none;padding:0;margin:0 0 28px}
-#avis .v513-reputation-list li{display:flex;gap:11px;align-items:flex-start;font-weight:600;line-height:1.5;color:#e3eaf3;font-size:.95rem}
-#avis .v513-reputation-list li span{display:inline-grid;flex:0 0 22px;place-items:center;width:22px;height:22px;border-radius:50%;color:#122039;background:#f6ce4b;font-size:.87rem;font-weight:900;margin-top:1px}
-#avis .v513-reputation-local{display:flex;gap:10px;align-items:flex-start;border-top:1px solid rgba(255,255,255,.16);padding-top:18px;font-size:.83rem;color:#cbd5e1;line-height:1.55}
-@media(max-width:870px){#avis .v513-reputation-layout{grid-template-columns:1fr}#avis .v513-reputation-proof{padding:27px 30px}#avis .v513-reputation-copy h2{max-width:22ch}}
-@media(max-width:560px){#avis .v513-reputation-layout{gap:20px}#avis .v513-reputation-copy{padding:0}#avis .v513-reputation-copy h2{font-size:clamp(1.85rem,8vw,2.35rem)}#avis .v513-reputation-actions{align-items:stretch}#avis .v513-google-primary,#avis .v513-google-secondary{width:100%;font-size:.94rem}#avis .v513-reputation-proof{padding:24px 21px;border-radius:18px}#avis .v513-reputation-symbol{margin-bottom:20px}}
-@media(prefers-reduced-motion:reduce){#avis .v513-google-primary,#avis .v513-google-secondary{transition:none}#avis .v513-google-primary:hover{transform:none}}
+
+/* Volta Site V5.13.1 — Avis Google premium : correction contraste et composition responsive.
+   Réglages strictement limités à #avis. Aucun compteur, avis recopié, script ou service externe.
+   Les couleurs de texte sont forcées pour neutraliser les styles historiques 'reviews' sur fond sombre. */
+#avis.reviews-wow{
+  position:relative;
+  isolation:isolate;
+  overflow:hidden;
+  background:radial-gradient(ellipse at 87% 24%,rgba(246,207,83,.13),transparent 39%),
+             radial-gradient(ellipse at 4% 92%,rgba(54,91,132,.18),transparent 39%),
+             linear-gradient(132deg,#0b111c 0%,#101b2a 56%,#131821 100%) !important;
+  color:#f8fafc !important;
+  padding:clamp(64px,7vw,112px) clamp(20px,4vw,60px) !important;
+  border-top:1px solid rgba(246,207,83,.16);
+}
+#avis.reviews-wow::before{content:"";position:absolute;inset:23px 23px auto auto;width:125px;height:125px;border-top:1px solid rgba(246,207,83,.17);border-right:1px solid rgba(246,207,83,.17);pointer-events:none;border-top-right-radius:15px}
+#avis.reviews-wow *{box-sizing:border-box}
+#avis .v5131-reviews-inner{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(290px,.85fr);max-width:1200px;margin:0 auto;align-items:center;gap:clamp(34px,6vw,88px);text-align:left}
+#avis .v5131-reviews-content{min-width:0;position:relative;z-index:1}
+#avis .v5131-eyebrow{display:flex;align-items:center;gap:11px;margin:0 0 23px !important;font-size:.81rem !important;letter-spacing:.18em !important;font-weight:850 !important;color:#f6d36d !important;line-height:1.35 !important}
+#avis .v5131-eyebrow-star{display:inline-grid;place-items:center;width:34px;height:34px;flex-shrink:0;border:1px solid rgba(246,211,109,.42);background:rgba(246,211,109,.09);border-radius:11px;color:#f8d768;font-size:1.1rem}
+#avis .v5131-eyebrow-line{height:1px;max-width:90px;flex:1;background:linear-gradient(90deg,rgba(246,211,109,.45),transparent)}
+#avis .v5131-reviews-content h2{color:#fff !important;font-size:clamp(2.15rem,4.55vw,4.15rem) !important;font-weight:850 !important;line-height:1.08 !important;letter-spacing:-.052em !important;max-width:16ch;margin:0 0 24px !important;text-wrap:balance}
+#avis .v5131-reviews-content h2 span{color:#f5ce61 !important;background:linear-gradient(110deg,#f9e3a0,#f6ce5a 65%,#e9b847);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+#avis .v5131-reviews-lead{font-size:clamp(1.04rem,1.5vw,1.20rem) !important;font-weight:450 !important;line-height:1.68 !important;color:#e3eaf3 !important;max-width:52ch;margin:0 0 24px !important}
+#avis .v5131-reviews-values{display:flex;flex-wrap:wrap;gap:9px;margin:0 0 32px}
+#avis .v5131-reviews-values>span{display:inline-flex;align-items:center;gap:8px;font-size:.87rem;font-weight:650;line-height:1.35;padding:9px 13px;border-radius:999px;background:rgba(255,255,255,.065);border:1px solid rgba(255,255,255,.12);color:#eaf0f9}
+#avis .v5131-reviews-values>span>span{color:#f5d274;font-weight:900}
+#avis .v5131-reviews-actions{display:flex;flex-wrap:wrap;align-items:center;gap:13px;margin:0}
+#avis .v5131-reviews-primary,#avis .v5131-reviews-secondary{display:inline-flex;box-sizing:border-box;align-items:center;justify-content:center;gap:11px;min-height:56px;padding:14px 19px;border-radius:14px;text-decoration:none !important;font-size:.985rem;font-weight:800;line-height:1.25;text-align:center;transition:transform .17s ease,background .17s ease,box-shadow .17s ease}
+#avis .v5131-reviews-primary{background:linear-gradient(105deg,#ffdf71 0%,#f6c94e 100%) !important;border:1px solid #e8ba3f !important;color:#162131 !important;box-shadow:0 12px 25px rgba(0,0,0,.24),inset 0 1px 0 rgba(255,255,255,.55)}
+#avis .v5131-reviews-primary:hover{background:#ffdf80 !important;transform:translateY(-2px);box-shadow:0 17px 30px rgba(0,0,0,.29)}
+#avis .v5131-reviews-primary .v5131-button-star{font-size:1.08rem;color:#66490d}
+#avis .v5131-reviews-primary .v5131-button-arrow{font-size:1.13rem;margin-left:4px;color:#182131}
+#avis .v5131-reviews-secondary{background:rgba(255,255,255,.055) !important;border:1px solid rgba(241,245,249,.4) !important;color:#fff !important;min-height:54px}
+#avis .v5131-reviews-secondary:hover{background:rgba(255,255,255,.13) !important;border-color:rgba(241,245,249,.7) !important}
+#avis .v5131-reviews-primary:focus-visible,#avis .v5131-reviews-secondary:focus-visible{outline:3px solid #fff;outline-offset:4px}
+#avis .v5131-reviews-showcase{position:relative;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden;min-height:395px;padding:30px;border-radius:26px;background:linear-gradient(150deg,rgba(255,255,255,.08),rgba(255,255,255,.018) 76%),#141e2b;border:1px solid rgba(248,211,109,.28);box-shadow:0 28px 60px rgba(0,0,0,.30),inset 0 1px 0 rgba(255,255,255,.095)}
+#avis .v5131-reviews-showcase::after{content:"";position:absolute;right:-75px;top:45px;width:255px;height:255px;pointer-events:none;background:radial-gradient(circle,rgba(246,211,109,.11),transparent 68%)}
+#avis .v5131-showcase-header{display:flex;align-items:center;gap:12px;position:relative;z-index:1;font-size:.78rem;letter-spacing:.12em;font-weight:850;color:#d4ddea}
+#avis .v5131-showcase-icon{display:inline-grid;place-items:center;width:46px;height:46px;border-radius:15px;color:#f5cf61;border:1px solid rgba(246,211,109,.3);background:rgba(246,211,109,.095);font-size:1.65rem;line-height:1}
+#avis .v5131-showcase-header strong{font-size:1.22rem;letter-spacing:-.025em;font-weight:800;color:#fff;margin-left:auto}
+#avis .v5131-showcase-center{position:relative;z-index:1;padding:20px 0 22px}
+#avis .v5131-showcase-sparkle{display:inline-block;font-size:2rem;color:#f5cd5b;margin-bottom:8px;line-height:1}
+#avis .v5131-showcase-kicker{font-size:.77rem !important;color:#f8da88 !important;font-weight:800 !important;letter-spacing:.11em !important;text-transform:uppercase;margin:0 0 12px !important}
+#avis .v5131-showcase-center h3{font-size:clamp(1.7rem,2.4vw,2.22rem) !important;line-height:1.16 !important;letter-spacing:-.035em !important;color:#fff !important;margin:0 0 14px !important;max-width:17ch;font-weight:800}
+#avis .v5131-showcase-explain{color:#e2e8f0 !important;font-size:.98rem !important;line-height:1.62 !important;max-width:38ch;margin:0 !important}
+#avis .v5131-showcase-footer{display:flex;gap:11px;align-items:center;position:relative;z-index:1;padding-top:18px;border-top:1px solid rgba(255,255,255,.14);font-size:.85rem;color:#d2deeb;line-height:1.4}
+#avis .v5131-showcase-tick{display:inline-grid;place-items:center;flex:0 0 25px;width:25px;height:25px;background:rgba(246,211,109,.14);border:1px solid rgba(246,211,109,.31);border-radius:50%;color:#f8d971;font-weight:900}
+@media (max-width:900px){#avis .v5131-reviews-inner{grid-template-columns:1fr;gap:32px}#avis .v5131-reviews-content h2{max-width:20ch}#avis .v5131-reviews-showcase{max-width:650px;min-height:310px}#avis .v5131-reviews-actions{gap:10px}}
+@media (max-width:600px){#avis.reviews-wow{padding:53px 21px 62px !important}#avis.reviews-wow::before{width:70px;height:70px;right:13px;top:13px}#avis .v5131-eyebrow{margin-bottom:20px !important;font-size:.72rem !important;letter-spacing:.14em !important}#avis .v5131-reviews-content h2{font-size:clamp(2.12rem,9vw,2.75rem) !important;max-width:16ch;margin-bottom:20px !important}#avis .v5131-reviews-lead{font-size:1.02rem !important;line-height:1.6 !important;margin-bottom:20px !important}#avis .v5131-reviews-values{gap:7px;margin-bottom:26px}#avis .v5131-reviews-values>span{font-size:.79rem;padding:8px 10px}#avis .v5131-reviews-actions{flex-direction:column;align-items:stretch}#avis .v5131-reviews-primary,#avis .v5131-reviews-secondary{width:100%;padding:14px 12px;min-height:56px;font-size:.95rem}#avis .v5131-reviews-showcase{min-height:0;padding:19px 21px;border-radius:19px}#avis .v5131-showcase-header{font-size:.7rem}#avis .v5131-showcase-icon{width:36px;height:36px;font-size:1.3rem}#avis .v5131-showcase-header strong{font-size:1.07rem}#avis .v5131-showcase-center{padding:20px 0 17px}#avis .v5131-showcase-sparkle{display:none}#avis .v5131-showcase-kicker{font-size:.71rem !important}#avis .v5131-showcase-center h3{font-size:1.52rem !important;max-width:22ch}#avis .v5131-showcase-explain{font-size:.91rem !important}#avis .v5131-showcase-footer{font-size:.79rem;padding-top:14px}}
+@media (prefers-reduced-motion:reduce){#avis .v5131-reviews-primary,#avis .v5131-reviews-secondary{transition:none}#avis .v5131-reviews-primary:hover{transform:none}}

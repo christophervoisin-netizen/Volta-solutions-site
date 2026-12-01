@@ -1,0 +1,29 @@
+AUDIT VOLTA SITE V5.13.1 — 1er décembre 2026
+================================================
+Base : V5.13_MISE_A_JOUR_REPUTATION_GOOGLE, elle-même issue de V5.12.2.
+
+PÉRIMÈTRE
+- Un seul bloc HTML modifié : section #avis dans index.html.
+- Une seule référence CSS cache-bustée : ?v=5131.
+- Anciennes règles CSS #avis remplacées par une couche CSS isolée, sans modifier
+  les deux règles communes V5.13 (top trust strip et encart hero).
+- Aucun autre fichier de site modifié.
+
+VÉRIFICATIONS STATIQUES
+- Analyse HTML et unicité des IDs : OK (19 identifiants).
+- Unicité de la section #avis : OK.
+- Deux liens externes Google, target_blank + rel=noopener noreferrer : OK.
+- Formulaire de contact, FAQ, pages locales, balises canonical,
+  JSON-LD, robots, sitemap : inchangés hors section.
+- Ancienne note chiffrée, nombre d'avis, noms / commentaires des clients : absents.
+- Aucun JavaScript, dépendance, police externe, widget, nouvelle permission : ajouté.
+- Couleurs principales de texte forcées avec sélecteurs #avis spécifiques,
+  assurant le contraste blanc sur fond bleu-nuit.
+- CSS responsive <=900px et <=600px.
+
+LIMITES
+- Rendu visuel vérifié sur des aperçus locaux d'isolation CSS, pas sur les
+  véritables styles historiques qui manquent du ZIP V5.12.2/V5.13.
+- Aucun accès aux clients ni aux données privées; aucun déploiement cloud.
+- Vérifier les liens Google et le rendu sur le site prévisualisé dans Cloudflare.
+- Une simple nouvelle section ne garantit pas de gains de positionnement Google.
