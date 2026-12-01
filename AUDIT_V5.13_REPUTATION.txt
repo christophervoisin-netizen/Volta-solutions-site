@@ -1,0 +1,40 @@
+AUDIT DE MISE À JOUR — VOLTA SITE V5.13 RÉPUTATION GOOGLE
+=======================================================
+Origine : ZIP V5.12.2 fourni par l’utilisateur, 20 fichiers.
+
+1. BASE ET PORTÉE
+- Les 20 fichiers d’origine ont été extraits à partir du ZIP fourni.
+- Seul index.html est modifié dans les fichiers existants.
+- Une feuille site-update-v513.css est ajoutée et chargée APRÈS V5.12.
+- 19 fichiers d’origine conservés octet pour octet.
+
+2. RECOMMANDATIONS SEO / BONNES PRATIQUES
+- Aucune reproduction des avis clients transmis antérieurement.
+- Anciennes mentions « 5,0/5 / 10 avis Google » supprimées aux 3 endroits,
+  car elles provenaient d’une vérification historique de septembre 2026.
+- Absence d’AggregateRating, Review et fausses étoiles en données structurées.
+- Balisage canonique, JSON-LD initial, H1, sitemap, robots, _redirects
+  conservés à l’identique. Liens vers fiche Google d’origine conservés.
+
+3. VALIDATIONS TECHNIQUES
+- Extraction ZIP et intégrité des fichiers contrôlées.
+- Un seul H1, un seul #avis, aucun identifiant HTML dupliqué.
+- Deux liens externes sécurisés dans la section avis (target blank + noopener).
+- Aucune nouvelle librairie JavaScript ; CSP inchangée.
+- Aucun événement Analytics/Google Ads, formulaire ni script modifié.
+- Le CSS prévu pour téléphone et bureau inclut focus clavier et réductions
+  d’animation.
+- Aucun avis, auteur, commentaire ou chiffre non vérifié inséré.
+
+4. POINT CRITIQUE : ASSETS ABSENTS DU ZIP D’ORIGINE
+- La V5.12.2 était explicitement un paquet partiel, pas le site complet.
+- Le kit correctif à fusionner avec le répertoire COMPLET est recommandé.
+- Ne pas remplacer le déploiement Cloudflare par le contenu du kit seul.
+
+5. RÉSERVES
+- Pas de test authentifié sur le compte Cloudflare ni déploiement réel.
+- Les liens Google Maps / avis sont repris tels quels de l’application
+  déjà en production ; Google peut exiger une connexion pour poster.
+- La note réelle et le nombre actuel d’avis n’ont pas été certifiés en
+  temps réel : ils sont donc volontairement absents des nouveaux textes.
+- Prévisualisation et contrôle visuel desktop/mobile avant publication requis.

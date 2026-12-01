@@ -1,0 +1,34 @@
+/* Volta Site V5.13 — Mise en avant des avis Google SANS citation d'avis ni note périmée.
+   Couche purement visuelle au-dessus de V5.12.2. Aucun appel réseau, JS ou widget externe. */
+.top-trust-strip .v513-trust-mini-link{color:inherit;text-decoration:none;font:inherit;line-height:inherit;border-bottom:1px dotted currentColor;text-underline-offset:3px}
+.top-trust-strip .v513-trust-mini-link:hover,.top-trust-strip .v513-trust-mini-link:focus-visible{border-bottom-style:solid}
+.hero-stats .v513-hero-reviews strong{font-size:clamp(.97rem,1.35vw,1.28rem);white-space:normal;line-height:1.2}
+.hero-stats .v513-hero-reviews small{font-size:clamp(.7rem,1vw,.82rem)}
+#avis.reviews-wow{overflow:hidden}
+#avis .v513-reputation-layout{box-sizing:border-box;display:grid;grid-template-columns:minmax(0,1.18fr) minmax(0,.82fr);gap:clamp(20px,3vw,42px);align-items:stretch;max-width:1220px;margin:0 auto;text-align:left}
+#avis .v513-reputation-copy{min-width:0;padding:clamp(12px,2.2vw,28px) 0}
+#avis .v513-reputation-copy .section-kicker{margin:0 0 15px}
+#avis .v513-reputation-copy h2{font-size:clamp(1.95rem,3.8vw,3.2rem);line-height:1.12;letter-spacing:-.03em;max-width:16ch;margin:0 0 20px;overflow-wrap:normal}
+#avis .v513-reputation-intro{font-size:clamp(1.06rem,1.5vw,1.23rem);font-weight:650;line-height:1.55;color:#152235;max-width:62ch;margin:0 0 14px}
+#avis .v513-reputation-text{font-size:1rem;line-height:1.76;color:#4b5565;max-width:68ch;margin:0 0 27px}
+#avis .v513-reputation-actions{display:flex;flex-direction:column;align-items:flex-start;gap:12px;margin:0 0 15px}
+#avis .v513-google-primary,#avis .v513-google-secondary{box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;gap:11px;max-width:100%;min-height:54px;padding:14px 22px;text-decoration:none;border-radius:13px;font-weight:800;line-height:1.35;text-align:center;transition:background .16s ease,box-shadow .16s ease,transform .16s ease}
+#avis .v513-google-primary{background:#f6ce4b;color:#111827;border:2px solid #e8bc31;box-shadow:0 12px 25px rgba(151,115,13,.19)}
+#avis .v513-google-primary:hover{background:#ffe27b;box-shadow:0 15px 28px rgba(151,115,13,.24);transform:translateY(-2px)}
+#avis .v513-google-secondary{color:#26354b;background:#fff;border:1px solid #cbd5e1;min-height:46px;padding:11px 16px;font-weight:740}
+#avis .v513-google-secondary:hover{background:#f1f5f9;border-color:#94a3b8}
+#avis .v513-google-primary:focus-visible,#avis .v513-google-secondary:focus-visible{outline:3px solid #1d4ed8;outline-offset:3px}
+#avis .v513-link-arrow{font-size:1.15rem;font-weight:800;flex:0 0 auto}
+#avis .v513-reputation-fineprint{font-size:.84rem;line-height:1.55;color:#64748b;margin:10px 0 0;max-width:64ch}
+#avis .v513-reputation-proof{box-sizing:border-box;min-width:0;position:relative;overflow:hidden;padding:clamp(25px,3.1vw,43px);border:1px solid rgba(246,206,75,.38);border-radius:24px;color:#f8fafc;background:linear-gradient(141deg,#111827 0%,#1d2b42 62%,#263d55 100%);box-shadow:0 18px 42px rgba(15,23,42,.16);display:flex;flex-direction:column;justify-content:center}
+#avis .v513-reputation-proof:before{content:"";position:absolute;right:-110px;top:-95px;width:280px;height:280px;background:radial-gradient(circle,rgba(246,206,75,.16),transparent 66%);pointer-events:none}
+#avis .v513-reputation-symbol{display:grid;place-items:center;width:60px;height:60px;background:rgba(246,206,75,.13);color:#f6ce4b;border:1px solid rgba(246,206,75,.36);border-radius:18px;font-size:2.5rem;line-height:1;margin-bottom:25px}
+#avis .v513-reputation-overline{font-size:.77rem;letter-spacing:.13em;text-transform:uppercase;font-weight:850;color:#f6ce4b;margin:0 0 12px}
+#avis .v513-reputation-proof h3{font-size:clamp(1.52rem,2.5vw,2.1rem);line-height:1.17;color:#fff;letter-spacing:-.025em;margin:0 0 22px;max-width:20ch}
+#avis .v513-reputation-list{display:grid;gap:16px;list-style:none;padding:0;margin:0 0 28px}
+#avis .v513-reputation-list li{display:flex;gap:11px;align-items:flex-start;font-weight:600;line-height:1.5;color:#e3eaf3;font-size:.95rem}
+#avis .v513-reputation-list li span{display:inline-grid;flex:0 0 22px;place-items:center;width:22px;height:22px;border-radius:50%;color:#122039;background:#f6ce4b;font-size:.87rem;font-weight:900;margin-top:1px}
+#avis .v513-reputation-local{display:flex;gap:10px;align-items:flex-start;border-top:1px solid rgba(255,255,255,.16);padding-top:18px;font-size:.83rem;color:#cbd5e1;line-height:1.55}
+@media(max-width:870px){#avis .v513-reputation-layout{grid-template-columns:1fr}#avis .v513-reputation-proof{padding:27px 30px}#avis .v513-reputation-copy h2{max-width:22ch}}
+@media(max-width:560px){#avis .v513-reputation-layout{gap:20px}#avis .v513-reputation-copy{padding:0}#avis .v513-reputation-copy h2{font-size:clamp(1.85rem,8vw,2.35rem)}#avis .v513-reputation-actions{align-items:stretch}#avis .v513-google-primary,#avis .v513-google-secondary{width:100%;font-size:.94rem}#avis .v513-reputation-proof{padding:24px 21px;border-radius:18px}#avis .v513-reputation-symbol{margin-bottom:20px}}
+@media(prefers-reduced-motion:reduce){#avis .v513-google-primary,#avis .v513-google-secondary{transition:none}#avis .v513-google-primary:hover{transform:none}}
