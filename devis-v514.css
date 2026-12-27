@@ -1,0 +1,22 @@
+#devis [hidden],#devis #quoteForm[hidden]{display:none!important}
+#devis .quote-form,#devis .form-block,#devis .file-label,#devis .form-grid label,#devis .project-grid label{min-width:0;overflow-wrap:anywhere}
+#devis .photo-note,#devis #demarrage,#devis #progression{font-size:.94rem;line-height:1.55;color:#f4ebdc;text-align:center}
+#devis .photo-note a,#demarrage a,#devis summary,#devis #selection{color:#ffd27c;text-decoration:underline;text-underline-offset:3px}
+#devis #selection{text-decoration:none}
+#devis .quote-submit{justify-self:center;cursor:pointer;min-height:50px;border:0;font:inherit;font-weight:800;white-space:normal}
+#devis .quote-submit:disabled{opacity:.64;cursor:progress}
+.v514-notice{margin:0 auto;width:min(100%,980px);color:#fff7e8;border:1px solid #ab8345;background:#211e18;padding:clamp(18px,3vw,30px);border-radius:20px;scroll-margin:100px 0 110px;overflow-wrap:anywhere;line-height:1.5;text-align:left}
+#recu{background:#10291f;border-color:#469f79}
+.v514-notice strong{display:block;color:#ffce78;font-size:1.18rem;line-height:1.4}
+#recu strong,#recu b{color:#9df2c7}
+#devis .v514-notice p{margin:12px 0;color:#f5f2ea;font-size:.98rem}
+.v514-actions{display:flex;flex-wrap:wrap;gap:10px;margin:17px 0}
+#devis .v514-notice button,#devis .v514-actions a{background:#34322e;color:white;border:1px solid #ffffff50;cursor:pointer;text-decoration:none;padding:12px 16px;font:inherit;font-weight:700;line-height:1.35;border-radius:12px;min-height:46px;text-align:center}
+#devis .v514-notice .wa514{background:#11613d}
+#devis .v514-notice :is(button,a,summary):focus-visible{outline:3px solid #ffc14a;outline-offset:3px}
+#devis .v514-notice summary{cursor:pointer}
+#devis .v514-notice textarea{margin:12px 0}
+@media(max-width:620px){.v514-actions>*{width:100%}#devis .project-grid,#devis .form-grid{grid-template-columns:minmax(0,1fr)!important}#devis .quote-form input:not([type=checkbox]),#devis .quote-form textarea{font-size:16px!important;min-width:0;max-width:100%}#devis .file-label input{font-size:14px!important}}
+#devis #retester{background:transparent;color:#ffd27c;border:0;text-decoration:underline;font:inherit;cursor:pointer;padding:9px}
+#devis .v514-required{color:#f4ebdc;font-size:.9rem;margin:0 0 14px;text-align:left}
+#devis .quote-form button:focus-visible{outline:3px solid #fff;outline-offset:3px}
