@@ -105,7 +105,8 @@
       }
     }
   ]
-}</script><link href="site-update-v57.css" rel="stylesheet"/><link href="site-update-v512.css" rel="stylesheet"/><link href="site-update-v513.css?v=5131" rel="stylesheet"/><link href="apple-touch-icon.png" rel="apple-touch-icon"/></head>
+}</script><link href="site-update-v57.css" rel="stylesheet"/><link href="site-update-v512.css" rel="stylesheet"/><link href="site-update-v513.css?v=5131" rel="stylesheet"/><link href="apple-touch-icon.png" rel="apple-touch-icon"/><link rel="stylesheet" href="/devis-v514.css">
+</head>
 <body><div aria-label="Informations utiles" class="top-trust-strip"><span>⚡ Dépannage &amp; devis</span><span>📍 Louhans et environ 50 km</span><span><a class="v513-trust-mini-link" href="#avis" aria-label="Consulter la rubrique des avis clients Google">⭐ Avis clients sur Google</a></span><span>🛡️ Décennale Allianz IARD</span></div>
 <header class="hero hero-human" id="accueil">
 <nav class="navbar navbar-human">
@@ -539,23 +540,10 @@
 <p class="section-kicker">Demande de devis</p>
 <h2>Parlez-moi de votre projet</h2>
 <p class="section-text">
-    Décrivez votre besoin en quelques secondes. Pour une panne nécessitant une réponse rapide, privilégiez l’appel téléphonique. Pour les projets, votre demande est envoyée directement à Volta Solutions 71.
+    Décrivez votre besoin en quelques secondes. Pour une panne nécessitant une réponse rapide, privilégiez l’appel téléphonique. Pour un devis, indiquez vos coordonnées et sélectionnez un projet ou décrivez votre besoin.
   </p>
-<form action="https://formsubmit.co/" class="quote-form" data-fs-domain="mail.fr" data-fs-user="voltasolutions71" enctype="multipart/form-data" id="quoteForm" method="POST">
-<input name="_subject" type="hidden" value="Nouvelle demande de devis - Volta Solutions 71"/>
-<input name="_template" type="hidden" value="table"/>
-<input name="_autoresponse" type="hidden" value="Bonjour,
-
-Merci pour votre demande de devis.
-
-Votre message a bien été transmis à Volta Solutions 71.
-Je reviendrai vers vous dans les meilleurs délais afin d’échanger sur votre projet.
-
-Cordialement,
-Christopher Voisin
-Volta Solutions 71
-06 31 38 31 66"/>
-<input name="_next" type="hidden" value="https://voltasolutions71.fr/?devis=envoye#devis"/>
+<script defer src="/devis-v514.js"></script>
+<form action="/api/devis" class="quote-form" enctype="multipart/form-data" id="quoteForm" method="POST" lang="fr">
 <input autocomplete="off" name="_honey" style="display:none" tabindex="-1" type="text"/>
 <div class="form-block">
 <h3>Votre projet</h3>
@@ -572,22 +560,23 @@ Volta Solutions 71
 </div>
 <div class="form-block">
 <h3>Vos coordonnées</h3>
+<p class="v514-required">* Champs obligatoires</p>
 <div class="form-grid">
 <label>
-<span>Nom</span>
-<input autocomplete="name" name="nom" placeholder="Votre nom" required="" type="text"/>
+<span>Nom *</span>
+<input autocomplete="name" name="nom" maxlength="100" placeholder="Votre nom" required="" type="text"/>
 </label>
 <label>
-<span>Téléphone</span>
-<input autocomplete="tel" inputmode="tel" name="telephone" placeholder="Votre téléphone" required="" type="tel"/>
+<span>Téléphone *</span>
+<input autocomplete="tel" inputmode="tel" name="telephone" maxlength="30" placeholder="Votre téléphone" required="" type="tel"/>
 </label>
 <label>
-<span>Email</span>
-<input autocomplete="email" name="email" placeholder="Votre email" required="" type="email"/>
+<span>E-mail *</span>
+<input autocomplete="email" name="email" maxlength="254" placeholder="Votre email" required="" type="email"/>
 </label>
 <label>
 <span>Ville</span>
-<input autocomplete="address-level2" name="ville" placeholder="Votre ville" type="text"/>
+<input autocomplete="address-level2" name="ville" maxlength="120" placeholder="Votre ville" type="text"/>
 </label>
 </div>
 </div>
@@ -595,28 +584,38 @@ Volta Solutions 71
 <h3>Décrivez votre besoin</h3>
 <label class="textarea-label">
 <span>Message</span>
-<textarea name="message" placeholder="Exemple : remplacement d’un tableau électrique, panne à diagnostiquer, raccordement photovoltaïque, stockage, borne de recharge..." rows="6"></textarea>
+<textarea name="message" maxlength="4000" placeholder="Exemple : remplacement d’un tableau électrique, panne à diagnostiquer, raccordement photovoltaïque, stockage, borne de recharge..." rows="6"></textarea>
 </label>
 <label class="file-label">
 <span>Photos / documents utiles (facultatif)</span>
 <input accept="image/jpeg,image/png,image/webp,application/pdf,.jpg,.jpeg,.png,.webp,.pdf" multiple="" name="pieces_jointes" type="file"/>
-<small>Photos JPG, PNG, WebP ou PDF uniquement. Taille totale maximum : 10 Mo.</small>
-<div class="form-error" hidden="" id="fileError"></div>
+<small>JPG, PNG, WebP ou PDF · 8 fichiers maximum · 10 Mo au total après optimisation des photos.</small>
+<small id="selection" aria-live="polite"></small>
 </label>
-<div class="photo-note">
-        📷 Votre demande est envoyée directement depuis le site avec les photos ajoutées, sans ouvrir votre boîte email.
-      </div>
+<div class="photo-note">Pour le devis, joignez uniquement les documents utiles au projet. <a href="/politique-confidentialite" target="_blank" rel="noopener">Utilisation de vos données</a></div>
 </div>
-<button class="btn primary quote-submit" type="submit">⚡ Envoyer ma demande de devis</button>
-<div aria-live="polite" class="quote-status" hidden="" id="quoteStatus">
-<div aria-hidden="true" class="volta-loader"><span></span></div>
-<div>
-<strong>Transmission électrique en cours...</strong>
-<p>Votre demande est en train d’être envoyée à Volta Solutions 71.</p>
-</div>
+<p class="photo-note" id="modeDirect" hidden>Le service en ligne est momentanément indisponible. Vous pourrez transférer votre texte par e-mail ou WhatsApp. Ajoutez vos fichiers dans l’application choisie. <span id="etatService" role="status"></span><button type="button" id="retester">Revérifier le service</button></p>
+<button class="btn primary quote-submit" type="submit" disabled>Envoyer ma demande de devis</button>
+<p id="demarrage">Si le formulaire reste indisponible, écrivez à <a href="mailto:voltasolutions71@mail.fr">voltasolutions71@mail.fr</a> ou appelez le <a href="tel:0631383166">06 31 38 31 66</a>.</p>
+<div aria-live="polite" id="progression" hidden></div>
+<div class="v514-notice" id="repli" tabindex="-1" hidden>
+<strong id="motif" role="alert"></strong>
+<p>Votre saisie reste sur cette page. En ouvrant WhatsApp ou votre messagerie, vous y transférerez le texte de la demande. Vous devrez valider l’envoi dans l’application.</p>
+<div class="v514-actions">
+<button type="button" class="wa514" id="versWa">Ouvrir WhatsApp</button>
+<button type="button" id="versMail">Préparer un e-mail</button>
+<a href="tel:0631383166">Appeler le 06 31 38 31 66</a></div>
+<p id="aideRepli">Vérifiez le message prérempli, ajoutez les fichiers dans l’application choisie et appuyez sur Envoyer.</p>
+<details id="copie"><summary>Copier ma demande</summary><textarea readonly aria-label="Récapitulatif à copier" id="resume"></textarea>
+<button type="button" id="copier">Copier le texte</button></details>
 </div>
 <p class="quote-reassurance">Réponse rapide • Devis gratuit • Sans engagement</p>
 </form>
+<div class="v514-notice" tabindex="-1" id="recu" hidden role="status">
+<strong>Merci, votre demande est enregistrée.</strong>
+<p>Conservez votre référence <b id="reference"></b>. Je vous recontacterai pour échanger sur votre projet.</p>
+<button type="button" id="autre">Faire une autre demande</button>
+</div>
 <div class="direct-contact">
 <p>Une panne ou une demande urgente ? Appelez directement.</p>
 <div>
@@ -678,19 +677,12 @@ Volta Solutions 71
 <button aria-label="Retour en haut" class="back-to-top">↑</button>
 <div aria-hidden="true" class="lightning-scroll"><span></span></div>
 <script>
-  function buildVoltaEmail() {
-    return 'voltasolutions71' + '@' + 'mail.fr';
-  }
-
   document.querySelectorAll('.js-email-link').forEach((link) => {
     const email = (link.dataset.user || 'voltasolutions71') + '@' + (link.dataset.domain || 'mail.fr');
     link.href = 'mailto:' + email;
     const text = link.querySelector('[data-email-text]');
     if (text) text.textContent = email;
   });
-
-  const pageParams = new URLSearchParams(window.location.search);
-  const devisEnvoye = pageParams.get('devis') === 'envoye';
 
   const topButton = document.querySelector('.back-to-top');
   const lightningScroll = document.querySelector('.lightning-scroll');
@@ -785,110 +777,6 @@ Volta Solutions 71
     if (event.key === 'ArrowLeft') moveLightbox(-1);
     if (event.key === 'ArrowRight') moveLightbox(1);
   });
-
-  const quoteForm = document.getElementById('quoteForm');
-  const quoteSubmit = document.querySelector('.quote-submit');
-  const quoteStatus = document.getElementById('quoteStatus');
-  const fileInput = quoteForm ? quoteForm.querySelector('input[type="file"]') : null;
-  const fileError = document.getElementById('fileError');
-  const maxUploadBytes = 10 * 1024 * 1024;
-  const allowedFileExtensions = ['jpg', 'jpeg', 'png', 'webp', 'pdf'];
-
-  if (quoteForm && devisEnvoye) {
-    const success = document.createElement('div');
-    success.className = 'form-success form-success-premium';
-    success.innerHTML = `
-      <div class="success-bolt">⚡</div>
-      <div>
-        <strong>Demande envoyée avec succès !</strong>
-        <p>Merci pour votre confiance. Votre demande de devis a bien été transmise à <b>Volta Solutions 71</b>.</p>
-        <p>Un email de confirmation peut vous être envoyé automatiquement. Pensez à vérifier vos courriers indésirables si vous ne le voyez pas.</p>
-        <p>Je reviendrai vers vous dans les meilleurs délais.</p>
-      </div>
-    `;
-    quoteForm.prepend(success);
-
-    const scrollToQuote = () => document.getElementById('devis')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
-    setTimeout(scrollToQuote, 150);
-    setTimeout(scrollToQuote, 850);
-    history.replaceState(null, '', window.location.pathname + '#devis');
-    if (typeof gtag === 'function') {
-      gtag('event', 'generate_lead', { method: 'quote_form' });
-    }
-  }
-
-  function validateQuoteFiles() {
-    if (!fileInput || !fileInput.files || !fileInput.files.length) return true;
-
-    const files = Array.from(fileInput.files);
-    const totalSize = files.reduce((sum, file) => sum + file.size, 0);
-    const invalidFile = files.find((file) => {
-      const ext = (file.name.split('.').pop() || '').toLowerCase();
-      return !allowedFileExtensions.includes(ext);
-    });
-
-    if (invalidFile) {
-      if (fileError) {
-        fileError.textContent = '⚠️ Format non autorisé : utilisez uniquement JPG, PNG, WebP ou PDF.';
-        fileError.hidden = false;
-        fileError.scrollIntoView({ behavior: 'smooth', block: 'center' });
-      }
-      return false;
-    }
-
-    if (totalSize > maxUploadBytes) {
-      if (fileError) {
-        fileError.textContent = '⚠️ Vos fichiers dépassent 10 Mo au total. Merci de réduire le nombre de photos ou de les compresser avant l’envoi.';
-        fileError.hidden = false;
-        fileError.scrollIntoView({ behavior: 'smooth', block: 'center' });
-      }
-      return false;
-    }
-
-    if (fileError) {
-      fileError.textContent = '';
-      fileError.hidden = true;
-    }
-    return true;
-  }
-
-  if (fileInput) {
-    fileInput.addEventListener('change', validateQuoteFiles);
-  }
-
-  if (quoteForm && quoteSubmit && quoteStatus) {
-    let voltaSubmitLocked = false;
-
-    quoteForm.addEventListener('submit', (event) => {
-      if (voltaSubmitLocked) return;
-      if (!quoteForm.checkValidity()) return;
-      if (!validateQuoteFiles()) {
-        event.preventDefault();
-        return;
-      }
-
-      event.preventDefault();
-      voltaSubmitLocked = true;
-
-      quoteForm.classList.add('is-sending');
-      quoteStatus.hidden = false;
-      quoteSubmit.disabled = true;
-      quoteSubmit.innerHTML = '⚡ Transmission en cours...';
-      quoteStatus.scrollIntoView({ behavior: 'smooth', block: 'center' });
-
-      if (lightningScroll) {
-        lightningScroll.classList.remove('active');
-        void lightningScroll.offsetWidth;
-        lightningScroll.classList.add('active');
-      }
-
-      setTimeout(() => {
-        quoteForm.action = 'https://formsubmit.co/' + buildVoltaEmail();
-        quoteForm.submit();
-      }, 900);
-    });
-  }
-
 
   const filterButtons = document.querySelectorAll('.filter-btn');
   const filterCards = document.querySelectorAll('.premium-filter-grid .real-card');
@@ -999,6 +887,7 @@ Volta Solutions 71
   document.addEventListener('click', function (event) {
     const link = event.target.closest('a');
     if (!link || typeof gtag !== 'function') return;
+    try { if(localStorage.getItem('voltaGoogleConsentV2')!=='granted') return; } catch { return; }
     const href = link.getAttribute('href') || '';
     if (href.startsWith('tel:')) gtag('event', 'click_phone', { event_category: 'contact' });
     if (href.startsWith('mailto:')) gtag('event', 'click_email', { event_category: 'contact' });
